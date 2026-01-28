@@ -1,0 +1,40 @@
+[
+  {
+    "title": "The Conjuring",
+    "Genre": "Horror"
+  },
+  {
+    "title": "It",
+    "Genre": "Horror"
+  },
+  {
+    "title": "Annabelle",
+    "Genre": "Horror"
+  },
+  {
+    "title": "Insidious",
+    "Genre": "Horror"
+  },
+  {
+    "title": "The Nun",
+    "Genre": "Horror"
+  },
+
+  {
+    "title": "Superman",
+    "Genre": "Action"
+  },
+  {
+    "title": "Hulk",
+    "Genre": "Action"
+  },
+  {
+    "title": "Avatar",
+    "Genre": "Action"
+  },
+  {
+    "title": "Iron man 3",
+    "Genre": "Action"
+  }
+]
+
